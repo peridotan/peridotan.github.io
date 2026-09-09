@@ -1,7 +1,6 @@
 # My Work - Cyber Security
 - [Vulnerability Intelligence Dashboard](https://peridotan.github.io/vulnerability-intelligence-dashboard/)[(Repositories)](https://github.com/peridotan/vulnerability-intelligence-dashboard)
 - [Security Intelligence Library](https://peridotan.github.io/security-intelligence-library/)[(Repositories)](https://github.com/peridotan/security-intelligence-library)
-- [EPSS Vendor Triage(Repositories)](https://github.com/peridotan/epss-vendor-triage)
 
 # My Work - Leather Craft
 - [レザークラフト](https://peridotan.github.io/leather-gallery/)
