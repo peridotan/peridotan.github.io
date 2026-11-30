@@ -1,0 +1,20 @@
+name: Portal link check
+on:
+  pull_request:
+    paths: ['index.html', 'scripts/check_links.py', '.github/workflows/link-check.yml']
+  push:
+    branches: [main]
+    paths: ['index.html', 'scripts/check_links.py', '.github/workflows/link-check.yml']
+  schedule:
+    - cron: '17 0 * * 1' # Monday 09:17 JST
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check portal links
+        run: python3 scripts/check_links.py
