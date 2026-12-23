@@ -55,20 +55,37 @@ footer{margin-top:22px;border-top:1px solid var(--line);padding:12px 0 0;color:v
 }
 @media(max-width:1100px){.secondary .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.secondary{grid-template-columns:1fr;gap:16px;padding:16px}.secondary section+section{border-left:0;border-top:1px solid var(--line);padding:16px 0 0}.secondary .tiles{grid-template-columns:1fr}}
+
+/* Purpose-first portal: two featured sections, four compact supporting sections. */
+.groups{align-items:stretch}
+.groups>section .tiles{grid-template-columns:1fr}
+.groups>section a.tile{min-height:58px}
+.supporting{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px}
+.supporting section{padding:12px 16px}
+.supporting h2{font-size:17px}
+.supporting .subtitle{margin-bottom:7px}
+.supporting .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+.supporting section[aria-labelledby="section-5"] .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+.supporting a.tile{min-height:48px;padding:7px 10px}
+.supporting .name{font-size:14px}
+.supporting .desc{font-size:12px}
+@media(min-width:1101px){.groups>section{padding:16px 18px}.groups>section .tiles{gap:8px}.supporting{gap:12px 24px}}
+@media(max-width:680px){.supporting{grid-template-columns:1fr;gap:16px}.supporting .tiles,.supporting section[aria-labelledby="section-5"] .tiles{grid-template-columns:1fr}}
 </style></head><body><main>
 <header><div><div class="eyebrow">PERIDOTAN / PERSONAL PORTAL</div><h1>My Projects &amp; Links</h1><p>セキュリティ・学習教材・ツール・趣味</p></div><button id="theme" type="button" aria-label="ライト・ダークテーマを切り替える">配色切替</button></header><div class="groups">
-<section aria-labelledby="section-1"><h2 id="section-1"><span>01</span>Security Intelligence</h2><p class="subtitle">セキュリティ情報・分析</p><div class="tiles">
-<a class="tile primary" href="https://peridotan.github.io/security-intelligence-portal/"><span class="copy"><span class="name">Security Intelligence Portal</span><span class="desc">セキュリティ情報の統合ポータル（v1.0.4）</span></span><span class="arrow" aria-hidden="true">↗</span></a>
+<section aria-labelledby="section-1"><h2 id="section-1"><span>01</span>Security Intelligence</h2><p class="subtitle">セキュリティを知る・調べる</p><div class="tiles">
+<a class="tile primary" href="https://peridotan.github.io/security-intelligence-portal/"><span class="copy"><span class="name">Security Intelligence Portal</span><span class="desc">セキュリティ情報の統合ポータル</span></span><span class="arrow" aria-hidden="true">↗</span></a>
 <a class="tile" href="https://peridotan.github.io/security-intelligence-library/"><span class="copy"><span class="name">Security Intelligence Library</span><span class="desc">セキュリティ動向・情報ライブラリ</span></span><span class="arrow" aria-hidden="true">↗</span></a>
 <a class="tile" href="https://peridotan.github.io/vulnerability-intelligence-dashboard/"><span class="copy"><span class="name">Vulnerability Intelligence Dashboard</span><span class="desc">脆弱性の優先順位付け</span></span><span class="arrow" aria-hidden="true">↗</span></a>
 <a class="tile" href="https://peridotan.github.io/threat-investigation-dashboard/"><span class="copy"><span class="name">Threat Investigation Dashboard</span><span class="desc">MITRE ATT&amp;CKに基づく脅威調査</span></span><span class="arrow" aria-hidden="true">↗</span></a>
 </div></section>
-<section aria-labelledby="section-2"><h2 id="section-2"><span>02</span>Security Learning</h2><p class="subtitle">ビジネスの基礎から図解で学ぶセキュリティ</p><div class="tiles">
-<a class="tile primary" href="https://peridotan.github.io/business-security-fundamentals/"><span class="copy"><span class="name">Business &amp; Security Fundamentals</span><span class="desc">セキュリティを学ぶ、その前に。ビジネスの目的から学ぶ基礎（v1.0.0）</span></span><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="tile" href="https://peridotan.github.io/cyber-incident-explorer/"><span class="copy"><span class="name">Cyber Incident Explorer</span><span class="desc">サイバー攻撃の進行と対策（v1.0.0）</span></span><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="tile" href="https://peridotan.github.io/authentication-explorer/"><span class="copy"><span class="name">Authentication Explorer</span><span class="desc">認証方式の仕組みと攻撃耐性（v1.0.0）</span></span><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="tile" href="https://peridotan.github.io/cryptography-explorer/"><span class="copy"><span class="name">Cryptography Explorer</span><span class="desc">暗号技術の仕組みと限界（v1.0.2）</span></span><span class="arrow" aria-hidden="true">↗</span></a>
+<section aria-labelledby="section-2"><h2 id="section-2"><span>02</span>Security Learning</h2><p class="subtitle">セキュリティを理解する・学ぶ</p><div class="tiles">
+<a class="tile primary" href="https://peridotan.github.io/business-security-fundamentals/"><span class="copy"><span class="name">Business &amp; Security Fundamentals</span><span class="desc">初めて学ぶ方はこちら。ビジネスの目的から学ぶ基礎</span></span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="tile" href="https://peridotan.github.io/cyber-incident-explorer/"><span class="copy"><span class="name">Cyber Incident Explorer</span><span class="desc">サイバー攻撃の進行と対策</span></span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="tile" href="https://peridotan.github.io/authentication-explorer/"><span class="copy"><span class="name">Authentication Explorer</span><span class="desc">認証方式の仕組みと攻撃耐性</span></span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="tile" href="https://peridotan.github.io/cryptography-explorer/"><span class="copy"><span class="name">Cryptography Explorer</span><span class="desc">暗号技術の仕組みと限界</span></span><span class="arrow" aria-hidden="true">↗</span></a>
 </div></section>
+<div class="supporting">
 <section aria-labelledby="section-3"><h2 id="section-3"><span>03</span>Frameworks &amp; Utilities</h2><p class="subtitle">フレームワーク・開発ツール</p><div class="tiles">
 <a class="tile" href="https://github.com/peridotan/ai-usage-security-framework"><span class="copy"><span class="name">AI Usage &amp; Security Framework</span><span class="desc">AI利活用・セキュリティフレームワーク（素案）</span></span><span class="arrow" aria-hidden="true">↗</span></a>
 <a class="tile" href="https://github.com/peridotan/epss-vendor-triage"><span class="copy"><span class="name">EPSS Vendor Triage</span><span class="desc">KEV・EPSSによる脆弱性分析</span></span><span class="arrow" aria-hidden="true">↗</span></a>
@@ -81,10 +98,9 @@ footer{margin-top:22px;border-top:1px solid var(--line);padding:12px 0 0;color:v
 <a class="tile" href="https://peridotan.github.io/health-chart/"><span class="copy"><span class="name">健康管理</span><span class="desc">健康データの管理</span></span><span class="arrow" aria-hidden="true">↗</span></a>
 <a class="tile" href="https://peridotan.github.io/countdown/countdown.html"><span class="copy"><span class="name">定年までのカウントダウン</span><span class="desc">定年までの残り日数</span></span><span class="arrow" aria-hidden="true">↗</span></a>
 </div></section>
-<div class="secondary">
-<section aria-labelledby="section-5"><h2 id="section-5"><span>05</span>Hobby</h2><p class="subtitle">趣味・作品・歴史学習</p><div class="tiles">
+<section aria-labelledby="section-5"><h2 id="section-5"><span>05</span>Hobby &amp; Culture</h2><p class="subtitle">趣味・作品・歴史学習</p><div class="tiles">
 <a class="tile" href="https://peridotan.github.io/leather-gallery/"><span class="copy"><span class="name">レザークラフト</span><span class="desc">作品ギャラリー</span></span><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="tile" href="https://peridotan.github.io/asuka-history-explorer/"><span class="copy"><span class="name">Asuka History Explorer（AHE）</span><span class="desc">古墳〜奈良時代の年表（v1.0.1）</span></span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="tile" href="https://peridotan.github.io/asuka-history-explorer/"><span class="copy"><span class="name">Asuka History Explorer（AHE）</span><span class="desc">古墳〜奈良時代の年表</span></span><span class="arrow" aria-hidden="true">↗</span></a>
 </div></section>
 <section aria-labelledby="section-6"><h2 id="section-6"><span>06</span>Profile &amp; Articles</h2><p class="subtitle">プロフィール・技術記事</p><div class="tiles">
 <a class="tile" href="https://github.com/peridotan"><span class="copy"><span class="name">GitHub</span><span class="desc">公開リポジトリ・プロフィール</span></span><span class="arrow" aria-hidden="true">↗</span></a>
